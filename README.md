@@ -106,8 +106,8 @@ The project is implemented using standard data science tools, including:
 
 ## Course Staff
 
-- Alan Jović  
-- Nikolina Frid  
+- prof. Alan Jović  
+- prof. Nikolina Frid  
 - Jana Faber  
 - Eda Jovičić  
 - Saša Kendjel  
