@@ -1,0 +1,18 @@
+1. data preparation - 1
+Priprema podataka je dobro odradena. Total_Consumption je korektno konstruiran iz electricity ocitanja, kronoloski split je postovan, skaliranje je objasnjeno i windowing je jasno prikazan zajedno s brojem train, validation i test uzoraka.
+
+2. HydraMultiRocketPlus or InceptionTime - 0.5 jer je InceptionTime sekcija sadrzajno vrlo dobra, ali autor i sam navodi da odabir najbolje epohe i najbolja konfiguracija djelomicno koriste testni skup kroz fastai validacijski split. To znaci da evaluacija nije potpuno neovisna, pa taj dio metodoloski nije sasvim cist. Sve ostalo u sekciji je dobro pokriveno: model je treniran, metrike su izracunate, postoji bazni i tuned model, tablica rezultata i smislen komentar.
+
+3. LSTM - 1
+LSTM dio je napravljen kako treba. Postoji bazni model, koristi se early stopping, prikazane su metrike i grafovi, tuning je opsezan i zakljucci o overfittingu i poboljsanju nakon tuninga su jasno napisani.
+
+4. additional comparison and visualization - 1
+Dodatne vizualizacije su vrlo dobre. Prikaz zadnja tri tjedna testa, reziduali, apsolutna pogreska kroz vrijeme i MAE po satu i danu u tjednu daju stvarni dodatni uvid, a komentari uz njih nisu samo formalni.
+
+5. final comparison - 1
+Zavrsna usporedba je dobro odradena. Ukljuceni su najbolji LSTM, najbolji InceptionTime i najbolji model iz Notebooka 3, zajedno s glavnim parametrima, RMSE i MAE. Odgovoreno je i na pitanja koji model je najbolji, jesu li DL modeli nadmasili prethodne modele i koji je DL pristup bio laksi za treniranje i tuning.
+
+6. code quality - 0.9 jer je kod pregledan, dobro organiziran i dokumentiran, ali nekoliko stvari se moglo napraviti efikasnije ili cisce. Primjerice, consumption = pd.read_csv('/kaggle/input/competitions/predikcija-potrosnje-energije/consumption.csv') cita cijelu datoteku bez usecols i dtype ogranicenja, sto je memorijski teze nego sto treba. Takoder, logika generiranja prozora i splitova je dobro zapakirana u funkcije, ali u InceptionTime tuningu se i dalje jako puno konfiguracija vrti kroz rucno definirani popis, pa bi dio toga mogao ici kroz manju parametriziranu petlju ili uz raniji pruning slabih kandidata. Dodatno, !pip install -q tsai > /dev/null 2>&1 radi posao na Kaggleu, ali robusnije bi bilo prvo provjeriti import pa instalirati samo ako je stvarno potrebno.
+
+GRADE: 5.4/6=90.00%
+0036546889

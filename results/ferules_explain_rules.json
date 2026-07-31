@@ -1,0 +1,200 @@
+{
+  "shap": {
+    "building_id": 749,
+    "top_features": [
+      {
+        "feature": "num__daily_lag1_autocorr",
+        "mean_abs_shap": 0.15545584448644117
+      },
+      {
+        "feature": "num__weekday_weekend_ratio",
+        "mean_abs_shap": 0.11440984960795855
+      },
+      {
+        "feature": "num__sum_meter_0",
+        "mean_abs_shap": 0.08836584917445657
+      },
+      {
+        "feature": "num__business_hour_fraction",
+        "mean_abs_shap": 0.0650769285253785
+      },
+      {
+        "feature": "cat__peak_hour_15",
+        "mean_abs_shap": 0.04734468336446115
+      },
+      {
+        "feature": "num__hourly_entropy",
+        "mean_abs_shap": 0.04555398493703151
+      },
+      {
+        "feature": "num__cloud_coverage_mean",
+        "mean_abs_shap": 0.027398462437828886
+      },
+      {
+        "feature": "cat__peak_hour_21",
+        "mean_abs_shap": 0.025923271231542942
+      }
+    ],
+    "snapshots": [
+      {
+        "snapshot_month": "2016-01",
+        "predicted_class": 1,
+        "predicted_probability_residential": 0.7,
+        "true_class": 1,
+        "top_contributors": [
+          {
+            "feature": "num__daily_lag1_autocorr",
+            "shap_value": -0.12360864256251856
+          },
+          {
+            "feature": "num__weekday_weekend_ratio",
+            "shap_value": 0.12211609487378318
+          },
+          {
+            "feature": "num__sum_meter_0",
+            "shap_value": -0.10760873422579022
+          },
+          {
+            "feature": "num__business_hour_fraction",
+            "shap_value": 0.08862131572630289
+          },
+          {
+            "feature": "num__hourly_entropy",
+            "shap_value": 0.04737019980226169
+          }
+        ],
+        "base_value": 0.5472321818976823
+      },
+      {
+        "snapshot_month": "2016-02",
+        "predicted_class": 1,
+        "predicted_probability_residential": 0.6,
+        "true_class": 1,
+        "top_contributors": [
+          {
+            "feature": "num__daily_lag1_autocorr",
+            "shap_value": -0.23440690195876734
+          },
+          {
+            "feature": "num__weekday_weekend_ratio",
+            "shap_value": 0.1124527544605011
+          },
+          {
+            "feature": "num__sum_meter_0",
+            "shap_value": -0.07693460081915553
+          },
+          {
+            "feature": "cat__peak_hour_21",
+            "shap_value": 0.07113330922267512
+          },
+          {
+            "feature": "num__hourly_entropy",
+            "shap_value": 0.04372461991748419
+          }
+        ],
+        "base_value": 0.5472321818976823
+      },
+      {
+        "snapshot_month": "2016-03",
+        "predicted_class": 1,
+        "predicted_probability_residential": 0.67,
+        "true_class": 1,
+        "top_contributors": [
+          {
+            "feature": "num__daily_lag1_autocorr",
+            "shap_value": -0.19025538121348606
+          },
+          {
+            "feature": "num__weekday_weekend_ratio",
+            "shap_value": 0.11752411696450879
+          },
+          {
+            "feature": "num__business_hour_fraction",
+            "shap_value": 0.09339842556545684
+          },
+          {
+            "feature": "num__sum_meter_0",
+            "shap_value": -0.0868281672287429
+          },
+          {
+            "feature": "num__hourly_entropy",
+            "shap_value": 0.052426323729199545
+          }
+        ],
+        "base_value": 0.5472321818976823
+      },
+      {
+        "snapshot_month": "2016-04",
+        "predicted_class": 1,
+        "predicted_probability_residential": 0.74,
+        "true_class": 1,
+        "top_contributors": [
+          {
+            "feature": "num__daily_lag1_autocorr",
+            "shap_value": -0.13333134506925237
+          },
+          {
+            "feature": "num__weekday_weekend_ratio",
+            "shap_value": 0.12721863074040543
+          },
+          {
+            "feature": "num__sum_meter_0",
+            "shap_value": -0.09745101187605196
+          },
+          {
+            "feature": "num__business_hour_fraction",
+            "shap_value": 0.09649861222666267
+          },
+          {
+            "feature": "num__hourly_entropy",
+            "shap_value": 0.05503511638038058
+          }
+        ],
+        "base_value": 0.5472321818976823
+      },
+      {
+        "snapshot_month": "2016-05",
+        "predicted_class": 0,
+        "predicted_probability_residential": 0.28,
+        "true_class": 1,
+        "top_contributors": [
+          {
+            "feature": "cat__peak_hour_15",
+            "shap_value": -0.19972091215265733
+          },
+          {
+            "feature": "num__daily_lag1_autocorr",
+            "shap_value": -0.09567695162818156
+          },
+          {
+            "feature": "num__weekday_weekend_ratio",
+            "shap_value": 0.09273765100059427
+          },
+          {
+            "feature": "num__sum_meter_0",
+            "shap_value": -0.07300673172254218
+          },
+          {
+            "feature": "num__hourly_entropy",
+            "shap_value": 0.029213664855831517
+          }
+        ],
+        "base_value": 0.5472321818976823
+      }
+    ]
+  },
+  "ripper": {
+    "base_test_f1": 0.35294117647058826,
+    "base_rules": "<Ruleset [[weekday_weekend_ratio=<1.0^sea_level_pressure_mean=1016.91-1017.59^cloud_coverage_mean=0.35-0.45] V [weekday_weekend_ratio=<1.0^cloud_coverage_mean=0.45-1.88^business_hour_fraction=0.44-0.46] V [daily_lag1_autocorr=>0.98^mean_energy_intensity=0.00071-0.001^weekday_weekend_ratio=<1.0] V [weekday_weekend_ratio=1.01-1.03^sea_level_pressure_mean=1016.14-1016.59^peak_hour=1] V [peak_hour=18^business_hour_fraction=0.44-0.46] V [weekday_weekend_ratio=<1.0^mean_energy_intensity=0.00042-0.00071] V [weekday_weekend_ratio=1.0-1.01^hourly_entropy=3.1619-3.1674] V [peak_hour=18^daily_lag1_autocorr=>0.98] V [weekday_weekend_ratio=1.03-1.06^peak_hour=19^hourly_entropy=3.1619-3.1674]]>",
+    "best_params": {
+      "k": 1,
+      "prune_size": 0.33,
+      "dl_allowance": 64
+    },
+    "cv_f1": 0.3192020592020592,
+    "tuned_test_f1": 0.35294117647058826,
+    "tuned_rules": "<Ruleset [[weekday_weekend_ratio=<1.0^sea_level_pressure_mean=1016.91-1017.59^cloud_coverage_mean=0.35-0.45] V [weekday_weekend_ratio=<1.0^cloud_coverage_mean=0.45-1.88^business_hour_fraction=0.44-0.46] V [daily_lag1_autocorr=>0.98^mean_energy_intensity=0.00071-0.001^weekday_weekend_ratio=<1.0] V [weekday_weekend_ratio=1.01-1.03^sea_level_pressure_mean=1016.14-1016.59^peak_hour=1] V [peak_hour=18^business_hour_fraction=0.44-0.46] V [weekday_weekend_ratio=<1.0^mean_energy_intensity=0.00042-0.00071] V [weekday_weekend_ratio=1.0-1.01^hourly_entropy=3.1619-3.1674] V [peak_hour=18^daily_lag1_autocorr=>0.98] V [weekday_weekend_ratio=1.03-1.06^peak_hour=19^hourly_entropy=3.1619-3.1674]]>",
+    "constrained_test_f1": 0.25806451612903225,
+    "constrained_rules": "<Ruleset [[weekday_weekend_ratio=<1.0^sea_level_pressure_mean=1016.91-1017.59] V [weekday_weekend_ratio=1.01-1.03^sea_level_pressure_mean=1016.14-1016.59] V [peak_hour=18^daily_lag1_autocorr=>0.98]]>"
+  }
+}

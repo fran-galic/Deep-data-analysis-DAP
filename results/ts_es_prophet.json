@@ -1,0 +1,69 @@
+{
+  "es": [
+    {
+      "name": "add_add_168",
+      "trend": "add",
+      "seasonal": "add",
+      "seasonal_periods": 168,
+      "damped_trend": false,
+      "rmse": 19234.905820970613,
+      "mae": 16355.245491023496
+    },
+    {
+      "name": "add_add_24_damped",
+      "trend": "add",
+      "seasonal": "add",
+      "seasonal_periods": 24,
+      "damped_trend": true,
+      "rmse": 19934.431606836497,
+      "mae": 15061.848201893488
+    },
+    {
+      "name": "baseline",
+      "trend": NaN,
+      "seasonal": "add",
+      "seasonal_periods": 24,
+      "damped_trend": false,
+      "rmse": 20644.639467403063,
+      "mae": 15990.117477400101
+    },
+    {
+      "name": "add_add_24",
+      "trend": "add",
+      "seasonal": "add",
+      "seasonal_periods": 24,
+      "damped_trend": false,
+      "rmse": 32285.242617197222,
+      "mae": 25729.77236621705
+    }
+  ],
+  "prophet": [
+    {
+      "name": "manual",
+      "daily_fourier": 10,
+      "weekly_fourier": 8,
+      "yearly_fourier": 10,
+      "holidays": false,
+      "rmse": 46280.878317460054,
+      "mae": 41115.236838782075
+    },
+    {
+      "name": "manual_holidays",
+      "daily_fourier": 10,
+      "weekly_fourier": 8,
+      "yearly_fourier": 10,
+      "holidays": true,
+      "rmse": 81724.73553673479,
+      "mae": 73565.73648607932
+    },
+    {
+      "name": "baseline",
+      "daily_fourier": 6,
+      "weekly_fourier": 4,
+      "yearly_fourier": 6,
+      "holidays": false,
+      "rmse": 106654.3353412934,
+      "mae": 95285.97889656214
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "feature_cols": [
+    "Total_Consumption",
+    "air_temperature_mean",
+    "air_temperature_std",
+    "dew_temperature_mean",
+    "sea_level_pressure_mean",
+    "wind_speed_mean",
+    "cloud_coverage_mean",
+    "precip_depth_sum",
+    "hour",
+    "dayofweek",
+    "month",
+    "dayofyear",
+    "is_weekend",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_6",
+    "lag_12",
+    "lag_24",
+    "lag_48",
+    "lag_168",
+    "roll_mean_3",
+    "roll_std_3",
+    "roll_min_3",
+    "roll_max_3",
+    "roll_mean_6",
+    "roll_std_6",
+    "roll_min_6",
+    "roll_max_6",
+    "roll_mean_12",
+    "roll_std_12",
+    "roll_min_12",
+    "roll_max_12",
+    "roll_mean_24",
+    "roll_std_24",
+    "roll_min_24",
+    "roll_max_24",
+    "roll_mean_48",
+    "roll_std_48",
+    "roll_min_48",
+    "roll_max_48",
+    "roll_mean_168",
+    "roll_std_168",
+    "roll_min_168",
+    "roll_max_168",
+    "expanding_mean",
+    "expanding_std"
+  ],
+  "train_size": 12162,
+  "test_size": 5213,
+  "results": [
+    {
+      "model": "RandomForestRegressor",
+      "rmse": 6024.8823214159565,
+      "mae": 2643.766416297367,
+      "pred_head": [
+        175507.46668987256,
+        171127.13222090417,
+        170668.97644712002,
+        168537.79201543826,
+        163338.9552075137,
+        163334.1768639809,
+        159268.5450265372,
+        158303.47418953088,
+        159823.29006779983,
+        160398.63608693256
+      ],
+      "top_importances": [
+        {
+          "feature": "Total_Consumption",
+          "importance_mean": 1.2322631061460352,
+          "importance_std": 0.026055218696071816
+        },
+        {
+          "feature": "hour",
+          "importance_mean": 0.05740997674250557,
+          "importance_std": 0.0020878829859653602
+        },
+        {
+          "feature": "lag_2",
+          "importance_mean": 0.025670156706863068,
+          "importance_std": 0.0009488327108025231
+        },
+        {
+          "feature": "lag_1",
+          "importance_mean": 0.016969283092241928,
+          "importance_std": 0.0008778043042805097
+        },
+        {
+          "feature": "roll_max_3",
+          "importance_mean": 0.011225524249841756,
+          "importance_std": 0.0005821787149917619
+        },
+        {
+          "feature": "roll_mean_3",
+          "importance_mean": 0.00942883686604452,
+          "importance_std": 0.000595359096751474
+        },
+        {
+          "feature": "lag_24",
+          "importance_mean": 0.005199982222846122,
+          "importance_std": 0.0006147855107908572
+        },
+        {
+          "feature": "lag_3",
+          "importance_mean": 0.003972182447317285,
+          "importance_std": 0.0001244662019943718
+        },
+        {
+          "feature": "roll_mean_12",
+          "importance_mean": 0.003823965328257317,
+          "importance_std": 0.0004298107235003838
+        },
+        {
+          "feature": "roll_min_3",
+          "importance_mean": 0.0035390485167905218,
+          "importance_std": 0.0002320141428238714
+        },
+        {
+          "feature": "lag_168",
+          "importance_mean": 0.0027286647687950636,
+          "importance_std": 0.0001534986425619699
+        },
+        {
+          "feature": "lag_6",
+          "importance_mean": 0.0025331565893474185,
+          "importance_std": 0.00027489917527767567
+        },
+        {
+          "feature": "dayofweek",
+          "importance_mean": 0.0018603121840836789,
+          "importance_std": 0.0001505803021274572
+        },
+        {
+          "feature": "is_weekend",
+          "importance_mean": 0.0018511310997656127,
+          "importance_std": 0.0001688115997627002
+        },
+        {
+          "feature": "roll_mean_6",
+          "importance_mean": 0.001230576249259152,
+          "importance_std": 5.8177464656408045e-05
+        },
+        {
+          "feature": "roll_max_6",
+          "importance_mean": 0.001119581218577681,
+          "importance_std": 0.00018058213530986933
+        },
+        {
+          "feature": "roll_min_168",
+          "importance_mean": 0.001101360960301223,
+          "importance_std": 0.00027770260407505723
+        },
+        {
+          "feature": "roll_min_48",
+          "importance_mean": 0.000566050280421615,
+          "importance_std": 9.581330102862575e-05
+        },
+        {
+          "feature": "roll_mean_24",
+          "importance_mean": 0.0005619131263625121,
+          "importance_std": 3.136807067433107e-05
+        },
+        {
+          "feature": "lag_12",
+          "importance_mean": 0.00044014548665947115,
+          "importance_std": 0.00010281112356918131
+        }
+      ]
+    },
+    {
+      "model": "XGBRegressor",
+      "rmse": 7540.071708071535,
+      "mae": 3686.070706130444,
+      "pred_head": [
+        175005.421875,
+        180778.359375,
+        175956.453125,
+        176436.40625,
+        170341.90625,
+        169629.46875,
+        166605.3125,
+        158285.546875,
+        161751.453125,
+        160834.328125
+      ],
+      "top_importances": [
+        {
+          "feature": "Total_Consumption",
+          "importance_mean": 0.9860622483271095,
+          "importance_std": 0.018579055680268665
+        },
+        {
+          "feature": "hour",
+          "importance_mean": 0.07005036543995871,
+          "importance_std": 0.0034296241261257696
+        },
+        {
+          "feature": "lag_1",
+          "importance_mean": 0.05705536164033338,
+          "importance_std": 0.003416622009309359
+        },
+        {
+          "feature": "lag_24",
+          "importance_mean": 0.03505439002906537,
+          "importance_std": 0.0046985845811830474
+        },
+        {
+          "feature": "lag_6",
+          "importance_mean": 0.01679365971066733,
+          "importance_std": 0.0015197460698990726
+        },
+        {
+          "feature": "lag_168",
+          "importance_mean": 0.013242889902260047,
+          "importance_std": 0.0008281940950064501
+        },
+        {
+          "feature": "lag_2",
+          "importance_mean": 0.011221811392411407,
+          "importance_std": 0.0005426229171345168
+        },
+        {
+          "feature": "roll_mean_6",
+          "importance_mean": 0.009423012855866752,
+          "importance_std": 0.000458600019225572
+        },
+        {
+          "feature": "air_temperature_mean",
+          "importance_mean": 0.0088500713542507,
+          "importance_std": 0.0017128910165143199
+        },
+        {
+          "feature": "roll_mean_12",
+          "importance_mean": 0.008089076458125666,
+          "importance_std": 0.0009326689363576343
+        },
+        {
+          "feature": "dayofweek",
+          "importance_mean": 0.007221317272944306,
+          "importance_std": 0.0003770962771375783
+        },
+        {
+          "feature": "lag_3",
+          "importance_mean": 0.006212845911870768,
+          "importance_std": 0.0004436301153147831
+        },
+        {
+          "feature": "roll_mean_3",
+          "importance_mean": 0.0059175863533718846,
+          "importance_std": 0.0005030969764541264
+        },
+        {
+          "feature": "roll_max_24",
+          "importance_mean": 0.004307582576259883,
+          "importance_std": 0.00040566393234638874
+        },
+        {
+          "feature": "roll_max_3",
+          "importance_mean": 0.002817515203862919,
+          "importance_std": 0.000277599981842513
+        },
+        {
+          "feature": "roll_mean_24",
+          "importance_mean": 0.002588184588169962,
+          "importance_std": 0.0002147413488148772
+        },
+        {
+          "feature": "roll_min_24",
+          "importance_mean": 0.0025316581395088524,
+          "importance_std": 0.00036185508375858114
+        },
+        {
+          "feature": "roll_std_48",
+          "importance_mean": 0.002206027687451839,
+          "importance_std": 0.00026163157352284463
+        },
+        {
+          "feature": "roll_std_12",
+          "importance_mean": 0.00217978682034633,
+          "importance_std": 0.00010233250889281799
+        },
+        {
+          "feature": "roll_max_12",
+          "importance_mean": 0.0020253668768055568,
+          "importance_std": 0.00021227390227845125
+        }
+      ]
+    }
+  ]
+}

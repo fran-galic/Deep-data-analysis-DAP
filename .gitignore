@@ -1,4 +1,14 @@
-.idea
-.python-version
+.cache/
+.idea/
+.venv/
 .env
+.python-version
+__pycache__/
+*.py[cod]
+*.pkl
+*.log
+*.exit
+.ipynb_checkpoints/
+
+# Course datasets are distributed through Kaggle and are not committed.
 data/*
